@@ -1,6 +1,6 @@
 # 🎨 FLUX klein 4B — Clean Local Wrapper
 
-A lightweight, intuitive local web interface for fast image generation powered by Black Forest Labs' **FLUX.2 [klein] 4B** model. Written 100% in **Python**.
+A lightweight, intuitive local web interface for fast image generation powered by Black Forest Labs' **FLUX klein 4B** model. Written 100% in **Python**.
 
 Designed with a focus on minimalism, high inference speed, and low VRAM consumption, allowing you to run smooth generations even on mid-range GPUs.
 
