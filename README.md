@@ -4,7 +4,7 @@ A lightweight, intuitive local web interface for fast image generation powered b
 
 Designed with a focus on minimalism, high inference speed, and low VRAM consumption, allowing you to run smooth generations even on mid-range GPUs.
 
-# <img src="./pythonlogo.png" width="32" height="32" valign="middle" alt="Python Logo"> FLUX.2 [klein] 4B — Clean Local Wrapper
+# <img src="./Pythonlogo.png" width="32" height="32" valign="middle" alt="Python"> FLUX.2 [klein] 4B — Clean Local Wrapper
 ![PyTorch](https://shields.io)
 ![License](https://shields.io)
 
